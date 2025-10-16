@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Class Activity 3</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <link rel="icon" type="image/x-icon" href="Logo_last.png">
+
+  <style>
+    .activity {
+      width: 100%;
+      height: auto;
+      background-color: rgb(156, 225, 247);
+      display: flex;
+      justify-content: center;
+      padding-top: 25px;
+      border-radius: 2px;
+    }
+
+    .activity p {
+      font-size: 50px;
+    }
+
+    #img-area {
+      width: 40%;
+    }
+
+    #content-area {
+      width: 60%;
+    }
+
+    #heading {
+      font-family: Harrington;
+      font-size: 36px;
+      font-weight: bolder;
+      color: maroon;
+    }
+   
+
+    table,
+    th,
+    td {
+      border: 2px solid black;
+      padding: 12px;
+      font-size: 29px;
+    }
+    th{
+      font-size: 1.2rem;
+    }
+    td{
+      font-size: 1.2rem;
+    }
+    .modal{
+      width: 100%;
+    }
+
+    .modal-body {
+      font-size: 1.5rem;
+    }
+    .modal-dialog {
+        max-width: 900px; /* Adjust the width as needed */
+    }
+    .revision{
+      .btn {
+            background: linear-gradient(135deg, #96C9F4, #5B9BD5); /* Light blue gradient */
+            border: none;
+            border-radius: 5px;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2), 
+                        -5px -5px 15px rgba(255, 255, 255, 0.5);
+            color: white; /* White text for contrast */
+            font-weight: bold;
+            padding: 12px 20px; /* Added padding for a larger button */
+            font-size: 16px; /* Increased font size */
+            transition: all 0.3s ease;
+        }
+        .btn:hover {
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3), 
+                        -2px -2px 10px rgba(255, 255, 255, 0.7);
+            transform: translateY(-3px); /* Lift effect on hover */
+        }
+        .btn:active {
+            box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.3), 
+                        inset -2px -2px 5px rgba(255, 255, 255, 0.7);
+            transform: translateY(2px); /* Pressed effect */
+        }
+    }
+    p{
+      margin-bottom: 0 !important;
+    }
+    ul{
+      margin-bottom: 0.2rem !important;
+    }
+    table {
+      width: 80%;
+      margin: auto;
+      border-collapse: collapse;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      background-color: #ffffff;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      border: 1px solid #ddd;
+      text-align: left;
+    }
+
+    th {
+      background-color: #6c63ff;
+      color: white;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    caption {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+
+<body>
+  <audio id="cheers">
+    <source src="cheers.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="points" src="Points.mp3"></audio>
+  <audio id="fail" src="fail.mp3"></audio>
+  <div class="header" style="width:100%; box-shadow:5px 5px 10px rgb(0, 0, 0); padding-bottom:10px;">
+    <img src="Logo.png" width="5%" style="float:left; margin-top:25px; padding-left: 10px;" class="img-responsive">
+    <span> <img src="header.png" width="30%" height="auto" class="img-responsive"></span>
+  </div>
+  
+  
+
+
+  <p></p>
+  <center>
+   <h3 id="" style="color: maroon;margin-top: 1%; " >What did we learn today?</h3> 
+
+  
+</center>
+
+
+ 
+<div class="container" style="font-size: 1.5rem;">
+  <p><br>
+   <b style="color: blueviolet;"> Complete Subject & Complete Predicate </b>
+<br>Complete Subject = The main noun/pronoun + all words describing it. 
+<br>Complete Predicate = The verb + all words that follow it. 
+
+<br><b>Examples:</b> "The ancient pyramids of Egypt tower over the desert." 
+
+   </p>
+   <ul>
+    <li>Complete Subject: "The ancient pyramids of Egypt" </li>
+    <li>Complete Predicate: "tower over the desert."</li>
+   </ul>
+   <br><p>
+     <b style="color: blueviolet;">Compound Subject & Compound Predicate </b>
+<br>Compound Subject = Two or more subjects sharing the same predicate. 
+<br>Compound Predicate = Two or more verbs sharing the same subject. 
+
+<br><b>Examples:</b> "Camels and horses carried travellers across the desert." 
+
+   </p>
+   <ul>
+    <li>Compound Subject: "Camels and horses" </li>
+    <li>Predicate: "carried travellers across the desert."</li>
+   </ul>
+   <br><p>
+     <b>Example:</b> "We explored the tombs and took photographs of the artefacts."  
+   </p>
+   <ul>
+    <li>Subject: "We" </li>
+    <li>Compound Predicate: "explored the tombs and took photographs."</li>
+   </ul>
+  
+  
+
+   
+   
+  
+  
+ 
+<br><div style="margin-top: 10px;">
+  <h1 class="text-warning fw-5"><u>Words that I learnt from the story</u></h1>
+  <br>
+  <p class="text-start" style="font-size: 22px;">
+      <b>Towering:</b> Very tall or high.<br>
+      <u>Sentence</u>: The towering pyramids of Egypt amazed us as we stood beneath them.<br><br>
+
+      <b>Pharaohs:</b> Ancient kings or rulers of Egypt.<br>
+      <u>Sentence</u>: The pharaohs were buried in grand tombs filled with treasures and secrets.<br><br>
+
+      <b>Scrolls:</b> Rolls of paper or parchment used for writing in ancient times.<br>
+      <u>Sentence</u>: The archaeologist carefully unrolled the ancient scrolls to study the old writing.
+  </p>
+</div>
+  
+</div>
+<br>
+<div class="container text-center ">
+  <a href="index.html" class="btn btn-primary mb-1 btn-lg text-center" style="height: 50px; width: 200px; font-size: 22px;">Back</a>
+</div>
+
+
+
+</body>
+
+</html>
